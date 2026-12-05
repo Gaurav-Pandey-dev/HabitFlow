@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="StartDayTimeFragmentHeading">"What time do you \nusually get up?"</string>
+    <string name="StartDayTimeFragmentSubHeading">"Choose the time you usually start a new \nday."</string>
+    <string name="FirstPoint">Plan daily routine with a habit list</string>
+    <string name="SecondPoint">Regulate your life with smart reminders</string>
+    <string name="ThirdPoint">Join scientifically designed journeys</string>
+    <string name="FourthPoint">Keep your streak and consolidate results</string>
+    <string name="EndDayTimeFragmentHeading">What time do you\nusually end your day</string>
+    <string name="EndDayTimeFragmentSubHeading">We\'II remind you to finish your checklist\nbefore that.</string>
+    <string name="FirstHabitFragment">Choose the first habit\nthat you\'d like to build</string>
+    <string name="GeneratingPlanFragment">Generating your habit\nplan</string>
+
+    <string-array name="ampm_options">
+        <item>AM</item>
+        <item>PM</item>
+    </string-array>
+
+
+</resources>

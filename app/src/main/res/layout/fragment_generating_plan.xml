@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GeneratingPlanFragment"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#F5F7F2"
+    android:padding="24dp">
+
+    <!-- Top spacing -->
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+
+    <!-- Main Heading -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/GeneratingPlanFragment"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:gravity="center"
+        android:fontFamily="@font/nunito_bold"/>
+
+    <!-- Middle spacing -->
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.7"/>
+
+    <com.developlofi.habitflow.CircularProgressView
+        android:id="@+id/circularProgress"
+        android:layout_width="280dp"
+        android:layout_height="280dp"/>
+
+    <!-- Bottom spacing -->
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.7"/>
+
+    <!-- Status Message -->
+
+    <TextView
+        android:id="@+id/tvGeneratingStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Analyzing your time schedule..."
+        android:textColor="@color/primary"
+        android:textSize="18sp"
+        android:fontFamily="@font/nunito_bold"
+        android:gravity="center"/>
+
+    <!-- Bottom spacing -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+
+
+
+</LinearLayout>

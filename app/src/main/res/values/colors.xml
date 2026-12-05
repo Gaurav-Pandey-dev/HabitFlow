@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Colors -->
+    <color name="primary">#526B54</color>
+    <color name="primary_dark">#304A36</color>
+    <color name="primary_light">#A8C5A0</color>
+    <color name="accent">#DCEBDD</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F5F7F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#E4EEE1</color>
+
+    <!-- Text Color -->
+    <color name="text_dark">#263A2B</color>
+    <color name="text_secondary">#777777</color>
+    <color name="text_light">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#34764B</color>
+    <color name="warning">#D99A55</color>
+    <color name="danger">#C65B5B</color>
+    <color name="info">#4969A8</color>
+
+    <!-- Category Colors -->
+    <color name="category_health">#E2F2E5</color>
+    <color name="category_fitness">#FCE9DF</color>
+    <color name="category_study">#E6ECFA</color>
+    <color name="category_productivity">#F5E9D9</color>
+    <color name="category_mindfulness">#EEE8F7</color>
+    <color name="category_personal">#F9E7ED</color>
+
+    <!-- Special Screens -->
+    <color name="recovery_background">#FFF7ED</color>
+    <color name="achievement_background">#FFF9E9</color>
+    <color name="mood_background">#F8F6FC</color>
+
+</resources>

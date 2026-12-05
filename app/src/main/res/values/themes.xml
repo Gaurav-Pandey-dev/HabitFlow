@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HabitFlow" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.HabitFlow" parent="Base.Theme.HabitFlow" />
+
+    <style name="WakeTimePickerTheme">
+        <item name="android:colorAccent">@color/primary</item>
+    </style>
+
+
+    <style name="CustomTimePicker" parent="@android:style/Widget.Material.TimePicker">
+        <item name="android:fontFamily">@font/nunito_bold</item>
+    </style>
+</resources>

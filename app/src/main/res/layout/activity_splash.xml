@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="@color/background"
+    android:id="@+id/main">
+
+    <!-- Logo Container -->
+
+    <FrameLayout
+        android:layout_width="116dp"
+        android:layout_height="116dp"
+        android:background="@drawable/splash_logo_background"
+        android:elevation="5dp">
+
+        <ImageView
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_splash_leaf"
+            android:contentDescription="HabitFlow leaf logo"/>
+
+    </FrameLayout>
+
+    <!-- App Name -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="HabitFlow"
+        android:textColor="@color/primary_dark"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/nunito_regular"
+        android:letterSpacing="0.02"/>
+
+    <!-- Tagline -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Small steps. Big changes."
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:fontFamily="@font/nunito_regular"
+        android:letterSpacing="0.02"/>
+
+    <ProgressBar
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="42dp"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/primary"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="65dp"
+        android:text="BUILD BETTER ROUTINES"
+        android:textColor="@color/primary"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:fontFamily="@font/nunito_regular"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Your journey starts here"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        android:fontFamily="@font/nunito_regular"/>
+
+</LinearLayout>
